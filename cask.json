@@ -7,9 +7,9 @@
     ],
     "desc": "Container runtime compatible with the Docker CLI, Compose and buildx",
     "homepage": "https://runkiri.com/",
-    "url": "https://github.com/libracoder/kiri/releases/download/v0.2.2/Kiri-0.2.2-arm64.dmg",
-    "version": "0.2.2",
-    "sha256": "0f0ed39fc08f971c33ead60371c9d58768d993a853407e136f63f62a7edc9864",
+    "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-arm64.dmg",
+    "version": "0.3.0",
+    "sha256": "efa89acd6fa0223b417a23d36e86eaa3f03c32f5ec348b15ab9a0ac703ef1282",
     "artifacts": [
       {
         "app": [
@@ -20,20 +20,20 @@
     "auto_updates": true,
     "variations": {
       "golden_gate": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.2.2/Kiri-0.2.2-x86_64.dmg",
-        "sha256": "f78299a131d28801bcdfafd4bc0af8737441181d217110ee955ce251691d83d9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.dmg",
+        "sha256": "3e5edd4b944a5de487cdecf3c3900e5c072e4744a58cb121817aeb9b6953e03d"
       },
       "tahoe": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.2.2/Kiri-0.2.2-x86_64.dmg",
-        "sha256": "f78299a131d28801bcdfafd4bc0af8737441181d217110ee955ce251691d83d9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.dmg",
+        "sha256": "3e5edd4b944a5de487cdecf3c3900e5c072e4744a58cb121817aeb9b6953e03d"
       },
       "sequoia": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.2.2/Kiri-0.2.2-x86_64.dmg",
-        "sha256": "f78299a131d28801bcdfafd4bc0af8737441181d217110ee955ce251691d83d9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.dmg",
+        "sha256": "3e5edd4b944a5de487cdecf3c3900e5c072e4744a58cb121817aeb9b6953e03d"
       },
       "sonoma": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.2.2/Kiri-0.2.2-x86_64.dmg",
-        "sha256": "f78299a131d28801bcdfafd4bc0af8737441181d217110ee955ce251691d83d9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.dmg",
+        "sha256": "3e5edd4b944a5de487cdecf3c3900e5c072e4744a58cb121817aeb9b6953e03d"
       }
     },
     "depends_on": {
@@ -160,9 +160,9 @@
     ],
     "desc": "Browser with nothing in the way",
     "homepage": "https://officecommun.com/search",
-    "url": "https://github.com/driceroland/Search/releases/download/v1.0.22/Search.dmg",
-    "version": "1.0.22",
-    "sha256": "72a609c07bbb126b301e07f5106131d20622e4294aaa916c0a7c0ba91f9397f3",
+    "url": "https://github.com/driceroland/Search/releases/download/v1.0.23/Search.dmg",
+    "version": "1.0.23",
+    "sha256": "c2391df28bff5ba65ac42f27f2d3103c493d1158407961ef84f57b8d9093fad2",
     "artifacts": [
       {
         "app": [
@@ -173,20 +173,20 @@
     "auto_updates": true,
     "variations": {
       "golden_gate": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.22/Search-Intel.dmg",
-        "sha256": "47e9ba63ad2a236b85a893b9c000a581e5203733a544f470125549c885faec37"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.23/Search-Intel.dmg",
+        "sha256": "016deb6f52d3758c104a122ca0cb3b660a1e4abba62cb3e24a26714dbaabd81e"
       },
       "tahoe": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.22/Search-Intel.dmg",
-        "sha256": "47e9ba63ad2a236b85a893b9c000a581e5203733a544f470125549c885faec37"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.23/Search-Intel.dmg",
+        "sha256": "016deb6f52d3758c104a122ca0cb3b660a1e4abba62cb3e24a26714dbaabd81e"
       },
       "sequoia": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.22/Search-Intel.dmg",
-        "sha256": "47e9ba63ad2a236b85a893b9c000a581e5203733a544f470125549c885faec37"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.23/Search-Intel.dmg",
+        "sha256": "016deb6f52d3758c104a122ca0cb3b660a1e4abba62cb3e24a26714dbaabd81e"
       },
       "sonoma": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.22/Search-Intel.dmg",
-        "sha256": "47e9ba63ad2a236b85a893b9c000a581e5203733a544f470125549c885faec37"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.23/Search-Intel.dmg",
+        "sha256": "016deb6f52d3758c104a122ca0cb3b660a1e4abba62cb3e24a26714dbaabd81e"
       }
     },
     "depends_on": {

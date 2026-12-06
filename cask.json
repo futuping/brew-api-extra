@@ -160,9 +160,9 @@
     ],
     "desc": "Browser with nothing in the way",
     "homepage": "https://officecommun.com/search",
-    "url": "https://github.com/driceroland/Search/releases/download/v1.0.24/Search.dmg",
-    "version": "1.0.24",
-    "sha256": "8aee7760ab2bd4aa80f7c8ea3fb76de23a9e46e17b35d35959c52da95ab81d21",
+    "url": "https://github.com/driceroland/Search/releases/download/v1.0.26/Search.dmg",
+    "version": "1.0.26",
+    "sha256": "ab779910c3c6e82509da56d29829fcd12c82269c8d22b6d93d66916c14736ecc",
     "artifacts": [
       {
         "app": [
@@ -173,20 +173,20 @@
     "auto_updates": true,
     "variations": {
       "golden_gate": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.24/Search-Intel.dmg",
-        "sha256": "3bcd420cac42ff41bea8bcbc5040c002e17da80c098b219b1964364a139a05e3"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.26/Search-Intel.dmg",
+        "sha256": "552ae2acb1295e147eada5dee613a1a7a0c138c98cb56141ecbc995ba7a6d634"
       },
       "tahoe": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.24/Search-Intel.dmg",
-        "sha256": "3bcd420cac42ff41bea8bcbc5040c002e17da80c098b219b1964364a139a05e3"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.26/Search-Intel.dmg",
+        "sha256": "552ae2acb1295e147eada5dee613a1a7a0c138c98cb56141ecbc995ba7a6d634"
       },
       "sequoia": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.24/Search-Intel.dmg",
-        "sha256": "3bcd420cac42ff41bea8bcbc5040c002e17da80c098b219b1964364a139a05e3"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.26/Search-Intel.dmg",
+        "sha256": "552ae2acb1295e147eada5dee613a1a7a0c138c98cb56141ecbc995ba7a6d634"
       },
       "sonoma": {
-        "url": "https://github.com/driceroland/Search/releases/download/v1.0.24/Search-Intel.dmg",
-        "sha256": "3bcd420cac42ff41bea8bcbc5040c002e17da80c098b219b1964364a139a05e3"
+        "url": "https://github.com/driceroland/Search/releases/download/v1.0.26/Search-Intel.dmg",
+        "sha256": "552ae2acb1295e147eada5dee613a1a7a0c138c98cb56141ecbc995ba7a6d634"
       }
     },
     "depends_on": {

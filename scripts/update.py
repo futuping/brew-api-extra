@@ -91,7 +91,10 @@ def build_catalog(
         token = str(spec["token"])
         adapter_name = str(spec["adapter"])
         source = fetch(str(spec["source"]))
-        metadata = ADAPTERS[adapter_name](source, spec)
+        try:
+            metadata = ADAPTERS[adapter_name](source, spec)
+        except RuntimeError as error:
+            raise RuntimeError(f"{token} ({adapter_name}): {error}") from error
         if metadata.get("token") != token:
             raise RuntimeError(f"adapter changed cask token {token!r}")
         catalog.append(metadata)

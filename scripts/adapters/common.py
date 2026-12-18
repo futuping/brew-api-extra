@@ -7,7 +7,13 @@ from collections.abc import Mapping
 from urllib.parse import urlparse
 
 SHA256_PATTERN = r"[0-9a-f]{64}"
-MACOS_VERSIONS = {"sonoma": "14", "sequoia": "15", "tahoe": "26"}
+MACOS_VERSIONS = {
+    "monterey": "12",
+    "ventura": "13",
+    "sonoma": "14",
+    "sequoia": "15",
+    "tahoe": "26",
+}
 
 
 def match(pattern: str, source: str, label: str) -> str:
@@ -28,10 +34,24 @@ def match_groups(
     return result.groups()
 
 
-def macos_requirement(source: str) -> dict[str, list[str]]:
-    minimum = match(
-        r"^\s*depends_on\s+macos:\s*:(\w+)\s*$", source, "macOS requirement"
+def macos_requirement(
+    source: str, *, required: bool = True
+) -> dict[str, list[str]] | None:
+    declarations = re.findall(
+        r"^[ \t]*depends_on[ \t]+macos\b(.*)$", source, re.MULTILINE
     )
+    if not declarations and not required:
+        return None
+    if len(declarations) != 1:
+        raise RuntimeError("expected exactly one macOS requirement in upstream cask")
+
+    # Both :sonoma and ">= :monterey" express an inclusive minimum.
+    requirement = re.fullmatch(
+        r':[ \t]*(?::(\w+)|">=[ \t]+:(\w+)")', declarations[0].strip()
+    )
+    if requirement is None:
+        raise RuntimeError("unable to parse macOS requirement from upstream cask")
+    minimum = requirement[1] or requirement[2]
     if minimum not in MACOS_VERSIONS:
         raise RuntimeError(f"unsupported macOS minimum: {minimum}")
     return {">=": [MACOS_VERSIONS[minimum]]}

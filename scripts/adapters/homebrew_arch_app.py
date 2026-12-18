@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import re
 from collections.abc import Mapping
 
 from .common import (
@@ -54,6 +53,7 @@ def build(source: str, spec: Mapping[str, object]) -> dict[str, object]:
             for variation in string_list(spec, "intel_variations")
         },
     )
-    if re.search(r"^\s*depends_on\s+macos\s*:", source, re.MULTILINE):
-        result["depends_on"] = {"macos": macos_requirement(source)}
+    macos = macos_requirement(source, required=False)
+    if macos is not None:
+        result["depends_on"] = {"macos": macos}
     return result

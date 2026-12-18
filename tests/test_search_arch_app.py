@@ -48,13 +48,27 @@ class SearchArchAppTests(unittest.TestCase):
             )
 
     def test_preserves_other_known_macos_minimums(self):
-        for name, version in (("sequoia", "15"), ("tahoe", "26")):
-            with self.subTest(name=name):
-                metadata = self.build(self.source.replace(":sonoma", ":" + name))
+        for value, version in (
+            (":sequoia", "15"),
+            (":tahoe", "26"),
+            ('">= :sonoma"', "14"),
+            ('">= :ventura"', "13"),
+        ):
+            with self.subTest(value=value):
+                metadata = self.build(self.source.replace(":sonoma", value))
                 self.assertEqual(metadata["depends_on"], {"macos": {">=": [version]}})
 
     def test_rejects_unknown_or_unsupported_macos_requirements(self):
-        for value in (":unknown", '">= :sonoma"', "[:sonoma, :sequoia]"):
+        for value in (
+            ":unknown",
+            '">= :unknown"',
+            '"> :monterey"',
+            '"<= :monterey"',
+            '">= :monterey',
+            '">= :monterey" if Hardware::CPU.arm?',
+            "[:sonoma, :sequoia]",
+            ":sonoma\n  depends_on macos: :sequoia",
+        ):
             with self.subTest(value=value), self.assertRaisesRegex(RuntimeError, "macOS"):
                 self.build(self.source.replace(":sonoma", value))
 

@@ -7,9 +7,9 @@
     ],
     "desc": "Container runtime compatible with the Docker CLI, Compose and buildx",
     "homepage": "https://runkiri.com/",
-    "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-arm64.dmg",
-    "version": "0.3.4",
-    "sha256": "58d78bf6812a1513d78989d3e9ec1815bcf248fdbbbd20fed7cdc4d2ae4be193",
+    "url": "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-arm64.dmg",
+    "version": "0.4.0",
+    "sha256": "03dd795f33f4081b4a79117e33546ddc61e770824d32e424dca02300b856e67a",
     "artifacts": [
       {
         "app": [
@@ -20,28 +20,28 @@
     "auto_updates": true,
     "variations": {
       "golden_gate": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.dmg",
-        "sha256": "efcf4f030eb16b19ec91051e150bc9d7e1e76fed7c03f6825da2824207d434e9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-x86_64.dmg",
+        "sha256": "9b5ede28f9be4e752b75ed68422f49144f80b9b11b3361c1b22d382ba7cedbc2"
       },
       "tahoe": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.dmg",
-        "sha256": "efcf4f030eb16b19ec91051e150bc9d7e1e76fed7c03f6825da2824207d434e9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-x86_64.dmg",
+        "sha256": "9b5ede28f9be4e752b75ed68422f49144f80b9b11b3361c1b22d382ba7cedbc2"
       },
       "sequoia": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.dmg",
-        "sha256": "efcf4f030eb16b19ec91051e150bc9d7e1e76fed7c03f6825da2824207d434e9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-x86_64.dmg",
+        "sha256": "9b5ede28f9be4e752b75ed68422f49144f80b9b11b3361c1b22d382ba7cedbc2"
       },
       "sonoma": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.dmg",
-        "sha256": "efcf4f030eb16b19ec91051e150bc9d7e1e76fed7c03f6825da2824207d434e9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-x86_64.dmg",
+        "sha256": "9b5ede28f9be4e752b75ed68422f49144f80b9b11b3361c1b22d382ba7cedbc2"
       },
       "ventura": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.dmg",
-        "sha256": "efcf4f030eb16b19ec91051e150bc9d7e1e76fed7c03f6825da2824207d434e9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-x86_64.dmg",
+        "sha256": "9b5ede28f9be4e752b75ed68422f49144f80b9b11b3361c1b22d382ba7cedbc2"
       },
       "monterey": {
-        "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.dmg",
-        "sha256": "efcf4f030eb16b19ec91051e150bc9d7e1e76fed7c03f6825da2824207d434e9"
+        "url": "https://github.com/libracoder/kiri/releases/download/v0.4.0/Kiri-0.4.0-x86_64.dmg",
+        "sha256": "9b5ede28f9be4e752b75ed68422f49144f80b9b11b3361c1b22d382ba7cedbc2"
       }
     },
     "depends_on": {
